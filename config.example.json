@@ -1,0 +1,15 @@
+{
+  "password": "REPLACE_WITH_STRONG_TOKEN",
+  "bind": "127.0.0.1",
+  "port": 9123,
+  "public_url": "https://your-host.example/bridge",
+  "agent_cmd": "hermes -z {prompt}",
+  "runners": {},
+  "max_jobs": 4,
+  "job_timeout": 1800,
+  "max_out_bytes": 262144,
+  "max_file_bytes": 524288,
+  "max_prompt_bytes": 65536,
+  "keep_jobs": 50,
+  "strip_ansi": true
+}
